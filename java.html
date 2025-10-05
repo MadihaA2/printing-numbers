@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Number Generator</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      text-align: center;
+      margin-top: 50px;
+    }
+    h1 {
+      color: #333;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      background-color: #4CAF50;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    p {
+      font-size: 20px;
+      color: #222;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎲 Random Number Generator (1–10)</h1>
+  <p>Click the button to generate random numbers!</p>
+
+  <button onclick="generateRandomNumbers()">Generate Numbers</button>
+
+  <div id="output"></div>
+
+  <script>
+    // Function to generate random numbers between 1 and 10
+    function generateRandomNumbers() {
+      let result = ""; // store numbers as text
+      for (let i = 1; i <= 5; i++) {
+        let randomNum = Math.floor(Math.random() * 10) + 1;
+        result += "Random number " + i + ": " + randomNum + "<br>";
+      }
+      document.getElementById("output").innerHTML = "<p>" + result + "</p>";
+    }
+  </script>
+
+</body>
+</html>
